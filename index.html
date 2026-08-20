@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Codificação de caracteres para suportar acentos -->
+  <meta charset="UTF-8">
+  <!-- Meta viewport para tornar o layout responsivo em dispositivos móveis -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Descrição exibida nos resultados de busca -->
+  <meta name="description" content="Portfólio de Desenvolvedor Full-Stack com projetos em destaque e stack de tecnologias.">
+  <!-- Título exibido na aba do navegador -->
+  <title>Portfólio Dev | Seu Nome</title>
+  <!-- Link para a folha de estilos -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============ NAVEGAÇÃO ============ -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <!-- Logo/marca do portfólio -->
+      <a href="#inicio" class="logo">&lt;Dev /&gt;</a>
+
+      <!-- Menu de navegação com âncoras para as seções -->
+      <nav class="nav-menu">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#projetos" class="nav-link">Projetos</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ SEÇÃO DE APRESENTAÇÃO ============ -->
+    <section id="inicio" class="hero">
+      <div class="container hero-inner">
+
+        <!-- Bloco de texto de apresentação personalizada -->
+        <div class="hero-content">
+          <!-- Pequeno selo/etiqueta acima do título -->
+          <span class="hero-badge">👋 Olá, seja bem-vindo(a)</span>
+
+          <!-- Título principal: nome e profissão -->
+          <h1 class="hero-title">
+            Sou <span class="gradient-text">Desenvolvedor(a) Full-Stack</span>
+          </h1>
+
+          <!-- Texto de apresentação pessoal -->
+          <p class="hero-description">
+            Crio experiências digitais modernas e funcionais, transformando
+            ideias em produtos web com foco em performance, acessibilidade e design.
+          </p>
+
+          <!-- Botões de ação rápida -->
+          <div class="hero-actions">
+            <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+            <a href="#contato" class="btn btn-outline">Fale comigo</a>
+          </div>
+        </div>
+
+        <!-- Ilustração decorativa do lado direito -->
+        <div class="hero-art" aria-hidden="true">
+          <!-- Moldura com gradiente e código de exemplo -->
+          <div class="code-card">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-yellow"></span>
+            <span class="dot dot-green"></span>
+            <pre class="code-text">
+<span class="tag">&lt;dev&gt;</span>
+  <span class="tag">nome</span>: <span class="string">"Seu Nome"</span>
+  <span class="tag">foco</span>: <span class="string">"Web"</span>
+  <span class="tag">estudando</span>: <span class="string">"React"</span>
+<span class="tag">&lt;/dev&gt;</span></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TAGS DE TECNOLOGIAS ============ -->
+    <section class="tech-stack">
+      <div class="container">
+        <!-- Título da seção -->
+        <h2 class="section-subtitle">Minha Stack</h2>
+
+        <!-- Conjunto de tags/tecnologias -->
+        <div class="tags">
+          <span class="tag-item">HTML</span>
+          <span class="tag-item">CSS</span>
+          <span class="tag-item">JavaScript</span>
+          <span class="tag-item">TypeScript</span>
+          <span class="tag-item">React</span>
+          <span class="tag-item">Node.js</span>
+          <span class="tag-item">Git</span>
+          <span class="tag-item">Figma</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS EM DESTAQUE ============ -->
+    <section id="projetos" class="projects">
+      <div class="container">
+        <!-- Título da seção -->
+        <h2 class="section-title">Projetos em <span class="gradient-text">destaque</span></h2>
+        <p class="section-description">Alguns trabalhos que desenvolvi durante minha jornada.</p>
+
+        <!-- Grade de cards de projetos -->
+        <div class="projects-grid">
+
+          <!-- Card 1 -->
+          <article class="card">
+            <div class="card-image">
+              <img src="assets/projeto1.svg" alt="Prévia do projeto E-commerce" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">E-commerce Store</h3>
+              <p class="card-text">
+                Loja virtual completa com carrinho de compras, catálogo de
+                produtos e painel administrativo.
+              </p>
+              <span class="card-tech">React • Node.js • PostgreSQL</span>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card">
+            <div class="card-image">
+              <img src="assets/projeto2.svg" alt="Prévia do projeto To-do List" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Task Manager</h3>
+              <p class="card-text">
+                Aplicativo de gerenciamento de tarefas com drag-and-drop,
+                filtros e armazenamento local.
+              </p>
+              <span class="card-tech">JavaScript • CSS • LocalStorage</span>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card">
+            <div class="card-image">
+              <img src="assets/projeto3.svg" alt="Prévia do projeto Dashboard" />
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">Dashboard Analytics</h3>
+              <p class="card-text">
+                Painel de dados com gráficos interativos e relatórios em
+                tempo real para equipes.
+              </p>
+              <span class="card-tech">TypeScript • React • Chart.js</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section id="contato" class="contact">
+      <div class="container">
+        <h2 class="section-title">Vamos <span class="gradient-text">conversar?</span></h2>
+        <p class="section-description">
+          Tem uma ideia, projeto ou oportunidade? Me chame nas redes sociais.
+        </p>
+
+        <!-- Links sociais -->
+        <div class="social-links">
+          <a href="https://github.com/" target="_blank" rel="noopener" class="social-btn">GitHub</a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-btn">LinkedIn</a>
+          <a href="mailto:seuemail@email.com" class="social-btn">E-mail</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ RODAPÉ ============ -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 &lt;Dev /&gt; — Desenvolvido com 💜 por Seu Nome</p>
+    </div>
+  </footer>
+
+</body>
+</html>
