@@ -1,0 +1,47 @@
+/* =====================================================
+   PAC-MAN - Estilos (style.css)
+   Define a aparência do layout da página do jogo.
+   ===================================================== */
+
+/* Remove margens, preenchimentos e aplica dimensionamento consistente */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+/* Corpo da página: fundo preto, textos claros, conteúdo centralizado */
+body {
+  background: #000;                       /* fundo preto (tela clássica) */
+  color: #fff;                            /* texto branco */
+  font-family: 'Courier New', monospace;  /* fonte retrô */
+  display: flex;                          /* layout flexbox vertical */
+  flex-direction: column;
+  align-items: center;                    /* centraliza horizontalmente */
+  justify-content: center;                /* centraliza verticalmente */
+  min-height: 100vh;                      /* ocupa a altura da tela */
+  user-select: none;                      /* impede seleção de texto */
+}
+
+/* HUD (cabeçalho): pontuação à esquerda, vidas à direita */
+#hud {
+  display: flex;
+  justify-content: space-between;         /* separa os dois lados */
+  width: 560px;                           /* mesma largura do canvas */
+  padding: 10px 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* Ícones das vidas ficam amarelos (como o Pac-Man) */
+#hud .lives { color: #ff0; }
+
+/* Valor da pontuação em ciano para diferenciar */
+#score { color: #0ff; }
+
+/* Mensagem de ajuda abaixo do jogo */
+#msg {
+  margin-top: 10px;
+  font-size: 18px;
+  color: #ff0;
+  min-height: 24px;                       /* reserva espaço fixo */
+}
+
+/* Canvas do jogo: borda azul (estilo labirinto clássico) */
+canvas { border: 2px solid #2121de; background: #000; }

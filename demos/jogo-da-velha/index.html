@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Velha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Jogo da Velha</h1>
+
+    <div class="modes">
+      <button id="btn1p" class="mode-btn active">1 Jogador (vs Computador)</button>
+      <button id="btn2p" class="mode-btn">2 Jogadores</button>
+    </div>
+
+    <div class="status" id="status">Vez de <span id="turn">X</span></div>
+
+    <div class="board" id="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+
+    <div class="scoreboard">
+      <div class="score x">
+        <span class="label">Jogador X</span>
+        <span class="value" id="scoreX">0</span>
+      </div>
+      <div class="score tie">
+        <span class="label">Empates</span>
+        <span class="value" id="scoreTie">0</span>
+      </div>
+      <div class="score o">
+        <span class="label" id="scoreOLabel">Computador O</span>
+        <span class="value" id="scoreO">0</span>
+      </div>
+    </div>
+
+    <div class="buttons">
+      <button id="btnReset" class="reset-btn">Reiniciar Placar</button>
+      <button id="btnNewGame" class="new-btn">Novo Jogo</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

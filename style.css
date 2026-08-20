@@ -338,6 +338,26 @@ body {
   border-radius: 999px;
 }
 
+/* Links de ação dentro do card */
+.card-links {
+  margin-top: 0.5rem;
+}
+
+.card-link {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+.card-link:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
 /* ---------- 7. CONTATO ---------- */
 .contact {
   padding: 4rem 0;

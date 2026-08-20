@@ -6,9 +6,9 @@
   <!-- Meta viewport para tornar o layout responsivo em dispositivos móveis -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Descrição exibida nos resultados de busca -->
-  <meta name="description" content="Portfólio de Desenvolvedor Full-Stack com projetos em destaque e stack de tecnologias.">
+  <meta name="description" content="Portfólio de Desenvolvedor Full-Stack de Thiago R. Silva com projetos em destaque e stack de tecnologias.">
   <!-- Título exibido na aba do navegador -->
-  <title>Portfólio Dev | Seu Nome</title>
+  <title>Portfólio Dev | Thiago R. Silva</title>
   <!-- Link para a folha de estilos -->
   <link rel="stylesheet" href="style.css">
 </head>
@@ -43,13 +43,14 @@
 
           <!-- Título principal: nome e profissão -->
           <h1 class="hero-title">
-            Sou <span class="gradient-text">Desenvolvedor(a) Full-Stack</span>
+            Sou <span class="gradient-text">Desenvolvedor Full-Stack</span>
           </h1>
 
           <!-- Texto de apresentação pessoal -->
           <p class="hero-description">
-            Crio experiências digitais modernas e funcionais, transformando
-            ideias em produtos web com foco em performance, acessibilidade e design.
+            Trago a base sólida: HTML, CSS e JavaScript. Estou avançando para
+            TypeScript, React, Node.js e APIs REST — com tudo versionado no
+            Git e GitHub e IA apoiando o desenvolvimento.
           </p>
 
           <!-- Botões de ação rápida -->
@@ -68,7 +69,7 @@
             <span class="dot dot-green"></span>
             <pre class="code-text">
 <span class="tag">&lt;dev&gt;</span>
-  <span class="tag">nome</span>: <span class="string">"Seu Nome"</span>
+  <span class="tag">nome</span>: <span class="string">"Thiago R."</span>
   <span class="tag">foco</span>: <span class="string">"Web"</span>
   <span class="tag">estudando</span>: <span class="string">"React"</span>
 <span class="tag">&lt;/dev&gt;</span></pre>
@@ -85,14 +86,16 @@
 
         <!-- Conjunto de tags/tecnologias -->
         <div class="tags">
+          <span class="tag-item">Git &amp; GitHub</span>
           <span class="tag-item">HTML</span>
           <span class="tag-item">CSS</span>
           <span class="tag-item">JavaScript</span>
           <span class="tag-item">TypeScript</span>
-          <span class="tag-item">React</span>
           <span class="tag-item">Node.js</span>
-          <span class="tag-item">Git</span>
-          <span class="tag-item">Figma</span>
+          <span class="tag-item">API REST</span>
+          <span class="tag-item">React</span>
+          <span class="tag-item">Containers</span>
+          <span class="tag-item">IA no Desenvolvimento</span>
         </div>
       </div>
     </section>
@@ -102,53 +105,62 @@
       <div class="container">
         <!-- Título da seção -->
         <h2 class="section-title">Projetos em <span class="gradient-text">destaque</span></h2>
-        <p class="section-description">Alguns trabalhos que desenvolvi durante minha jornada.</p>
+        <p class="section-description">Alguns projetos que desenvolvi durante minha jornada de estudos.</p>
 
         <!-- Grade de cards de projetos -->
         <div class="projects-grid">
 
-          <!-- Card 1 -->
+          <!-- Card 1 - Festivite -->
           <article class="card">
             <div class="card-image">
-              <img src="assets/projeto1.svg" alt="Prévia do projeto E-commerce" />
+              <img src="assets/projeto1.svg" alt="Prévia do projeto Festivite, criador de convites digitais" />
             </div>
             <div class="card-body">
-              <h3 class="card-title">E-commerce Store</h3>
+              <h3 class="card-title">Festivite</h3>
               <p class="card-text">
-                Loja virtual completa com carrinho de compras, catálogo de
-                produtos e painel administrativo.
+                Criador de convites digitais com formulário multi-etapas:
+                dados do evento, cor, tema, upload de imagem e contato.
               </p>
-              <span class="card-tech">React • Node.js • PostgreSQL</span>
+              <span class="card-tech">HTML • CSS • Google Fonts</span>
+              <div class="card-links">
+                <a href="demos/festivite/index.html" class="card-link" target="_blank" rel="noopener">Ver demo</a>
+              </div>
             </div>
           </article>
 
-          <!-- Card 2 -->
+          <!-- Card 2 - Pac-Man -->
           <article class="card">
             <div class="card-image">
-              <img src="assets/projeto2.svg" alt="Prévia do projeto To-do List" />
+              <img src="assets/projeto2.svg" alt="Prévia do projeto Pac-Man, recriação do clássico" />
             </div>
             <div class="card-body">
-              <h3 class="card-title">Task Manager</h3>
+              <h3 class="card-title">Pac-Man</h3>
               <p class="card-text">
-                Aplicativo de gerenciamento de tarefas com drag-and-drop,
-                filtros e armazenamento local.
+                Recriação do clássico em JavaScript puro com HTML5 Canvas:
+                4 fantasmas com IA distinta, super pílulas, túnel, vidas e fases.
               </p>
-              <span class="card-tech">JavaScript • CSS • LocalStorage</span>
+              <span class="card-tech">JavaScript • HTML5 Canvas • CSS</span>
+              <div class="card-links">
+                <a href="demos/pac-man/index.html" class="card-link" target="_blank" rel="noopener">Ver demo</a>
+              </div>
             </div>
           </article>
 
-          <!-- Card 3 -->
+          <!-- Card 3 - Jogo da Velha -->
           <article class="card">
             <div class="card-image">
-              <img src="assets/projeto3.svg" alt="Prévia do projeto Dashboard" />
+              <img src="assets/projeto3.svg" alt="Prévia do projeto Jogo da Velha" />
             </div>
             <div class="card-body">
-              <h3 class="card-title">Dashboard Analytics</h3>
+              <h3 class="card-title">Jogo da Velha</h3>
               <p class="card-text">
-                Painel de dados com gráficos interativos e relatórios em
-                tempo real para equipes.
+                Jogo da velha com modo contra computador (IA Minimax com
+                poda alpha-beta) e modo 2 jogadores, com placar completo.
               </p>
-              <span class="card-tech">TypeScript • React • Chart.js</span>
+              <span class="card-tech">JavaScript • Minimax • CSS</span>
+              <div class="card-links">
+                <a href="demos/jogo-da-velha/index.html" class="card-link" target="_blank" rel="noopener">Ver demo</a>
+              </div>
             </div>
           </article>
 
@@ -161,14 +173,13 @@
       <div class="container">
         <h2 class="section-title">Vamos <span class="gradient-text">conversar?</span></h2>
         <p class="section-description">
-          Tem uma ideia, projeto ou oportunidade? Me chame nas redes sociais.
+          Tem uma ideia, projeto ou oportunidade? Me chame pelo telefone ou GitHub.
         </p>
 
         <!-- Links sociais -->
         <div class="social-links">
           <a href="https://github.com/" target="_blank" rel="noopener" class="social-btn">GitHub</a>
-          <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="social-btn">LinkedIn</a>
-          <a href="mailto:seuemail@email.com" class="social-btn">E-mail</a>
+          <a href="https://wa.me/5561998361296" target="_blank" rel="noopener" class="social-btn">WhatsApp +55 61 99836-1296</a>
         </div>
       </div>
     </section>
@@ -178,7 +189,7 @@
   <!-- ============ RODAPÉ ============ -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2026 &lt;Dev /&gt; — Desenvolvido com 💜 por Seu Nome</p>
+      <p>&copy; 2026 &lt;Dev /&gt; — Desenvolvido com 💜 por Thiago R. Silva</p>
     </div>
   </footer>
 

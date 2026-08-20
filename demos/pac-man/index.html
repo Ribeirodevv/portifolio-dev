@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!--
+  Pac-Man
+  - index.html : estrutura da página (HUD, canvas e mensagens)
+  - style.css  : estilos visuais do layout
+  - game.js    : toda a lógica e desenho do jogo
+
+  Como executar: basta abrir index.html no navegador.
+-->
+<html lang="pt-BR">
+<head>
+  <!-- Codificação de caracteres (suporta acentos) -->
+  <meta charset="UTF-8">
+  <!-- Torna a página responsiva em dispositivos móveis -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Título exibido na aba do navegador -->
+  <title>Pac-Man</title>
+  <!-- Importa os estilos do jogo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HUD (Head-Up Display): mostra pontuação e vidas no topo -->
+  <div id="hud">
+    <span>SCORE: <span id="score">0</span></span>
+    <span id="lives"></span>
+  </div>
+
+  <!-- Canvas onde o jogo inteiro é desenhado (560x620 pixels) -->
+  <canvas id="game" width="560" height="620"></canvas>
+
+  <!-- Mensagem de ajuda / status do jogo -->
+  <div id="msg">Use as setas ou WASD para mover. Pressione Espaço para pausar.</div>
+
+  <!-- Carrega o código do jogo (deve vir por último para os elementos acima já existirem) -->
+  <script src="game.js"></script>
+</body>
+</html>
