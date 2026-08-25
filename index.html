@@ -6,9 +6,16 @@
   <!-- Meta viewport para tornar o layout responsivo em dispositivos móveis -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <!-- Descrição exibida nos resultados de busca -->
-  <meta name="description" content="Portfólio de Desenvolvedor Full-Stack de Thiago R. Silva com projetos em destaque e stack de tecnologias.">
+  <meta name="description" content="Portfólio de Desenvolvedor Full-Stack de Thiago Ribeiro com projetos em destaque e stack de tecnologias.">
   <!-- Título exibido na aba do navegador -->
-  <title>Portfólio Dev | Thiago R. Silva</title>
+  <title>Portfólio Dev | Thiago Ribeiro</title>
+  <!-- Fontes modernas (Sora para títulos, Inter para textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
   <!-- Link para a folha de estilos -->
   <link rel="stylesheet" href="style.css">
 </head>
@@ -24,6 +31,7 @@
       <!-- Menu de navegação com âncoras para as seções -->
       <nav class="nav-menu">
         <a href="#inicio" class="nav-link">Início</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
         <a href="#projetos" class="nav-link">Projetos</a>
         <a href="#contato" class="nav-link">Contato</a>
       </nav>
@@ -38,6 +46,9 @@
 
         <!-- Bloco de texto de apresentação personalizada -->
         <div class="hero-content">
+          <!-- Avatar de perfil -->
+          <img src="assets/avatar.svg" alt="Avatar de Thiago Ribeiro" class="avatar" />
+
           <!-- Pequeno selo/etiqueta acima do título -->
           <span class="hero-badge">👋 Olá, seja bem-vindo(a)</span>
 
@@ -69,7 +80,7 @@
             <span class="dot dot-green"></span>
             <pre class="code-text">
 <span class="tag">&lt;dev&gt;</span>
-  <span class="tag">nome</span>: <span class="string">"Thiago R."</span>
+  <span class="tag">nome</span>: <span class="string">"Thiago Ribeiro"</span>
   <span class="tag">foco</span>: <span class="string">"Web"</span>
   <span class="tag">estudando</span>: <span class="string">"React"</span>
 <span class="tag">&lt;/dev&gt;</span></pre>
@@ -96,6 +107,46 @@
           <span class="tag-item">React</span>
           <span class="tag-item">Containers</span>
           <span class="tag-item">IA no Desenvolvimento</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SOBRE MIM ============ -->
+    <section id="sobre" class="about">
+      <div class="container">
+        <h2 class="section-title">Sobre <span class="gradient-text">mim</span></h2>
+        <p class="section-description">
+          Meu caminho como desenvolvedor e o que sei fazer hoje.
+        </p>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              Sou <strong>Thiago Ribeiro</strong>, desenvolvedor em formação no
+              caminho <strong>Full-Stack</strong>. Comecei pelo fundamento da
+              web — HTML, CSS e JavaScript — e hoje construo interfaces
+              interativas (incluindo jogos com Canvas e algoritmos como
+              Minimax). Estou avançando no <strong>TypeScript</strong>,
+              <strong>React</strong>, <strong>Node.js</strong> e
+              <strong>APIs REST</strong>, versionando tudo no
+              <strong>Git e GitHub</strong>.
+            </p>
+          </div>
+
+          <div class="about-skills">
+            <div class="skill-row">
+              <span class="skill-label">Front-end</span>
+              <span class="skill-value">HTML • CSS • JavaScript • React</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-label">Back-end</span>
+              <span class="skill-value">Node.js • API REST • Containers</span>
+            </div>
+            <div class="skill-row">
+              <span class="skill-label">Ferramentas</span>
+              <span class="skill-value">Git &amp; GitHub • IA no aprendizado</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -189,7 +240,7 @@
   <!-- ============ RODAPÉ ============ -->
   <footer class="footer">
     <div class="container">
-      <p>&copy; 2026 &lt;Dev /&gt; — Desenvolvido com 💜 por Thiago R. Silva</p>
+      <p>&copy; 2026 &lt;Dev /&gt; — Desenvolvido com 💜 por Thiago Ribeiro</p>
     </div>
   </footer>
 
